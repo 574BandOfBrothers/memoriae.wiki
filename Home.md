@@ -2,7 +2,7 @@
 
 This repo is created for the Boğaziçi University, Software Engineering - 574 (Software Development As a Team) class. 
 
-## Abou Memoriae
+## About Memoriae
 This wiki is an index of documentations for the Memoriae Project. Which may be considered as an annotation tool for living memories. 
 
 ## Requirements
