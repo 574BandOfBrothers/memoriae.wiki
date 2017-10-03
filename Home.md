@@ -12,9 +12,9 @@ This wiki is an index of documentations for the Memoriae Project. Which may be c
 
 #### Entry
 2. Users shall create annotations on existing entries from the system or create new entries or annotations.
-     2.1 User shall take or upload photos as entries. 
-     2.2 User shall describe the entry and record information related to it.
-     2.3 User shall type or select a category for the item he wants to describe.
+&nbsp;&nbsp;2.1 User shall take or upload photos as entries. 
+&nbsp;&nbsp;2.2 User shall describe the entry and record information related to it.
+&nbsp;&nbsp;2.3 User shall type or select a category for the item he wants to describe.
 3. Users shall see list of newest items according to time of entry in descending order.
  
 #### Profile
