@@ -37,9 +37,9 @@ This wiki is an index of documentations for the Memoriae Project. Which may be c
 
 
 TBD | Possible additions:
-User shall rate items on the application.
-Users shall see list of top rated items according to time of entry in descending order.
-User shall create annotations not just on artefacts but also on items. (No tourist focus?!)
+~~User shall rate items on the application.~~
+~~Users shall see list of top rated items according to time of entry in descending order.~~
+~~User shall create annotations not just on artefacts but also on items. (No tourist focus?!)~~
 
 ## Mock-ups
 
