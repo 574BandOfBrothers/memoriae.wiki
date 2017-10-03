@@ -21,3 +21,34 @@
 #11 Does it have a user interface or is it command-line based? If yes, what are the elements of the user interface, like tabs, lists, pages?
 
 #12 Is current architecture stand-alone or client-server? If client-server, does it have a mobile version?
+
+Non-functional Requirements Potential Trade-off List:
+
+# Quality of Service
+## Safety
+## Security
+### Confidentiality
+### Integrity
+### Availability
+## Reliability
+## Performance
+### Time
+### Space
+### Cost
+## Interface
+### User interaction
+### Device interaction
+### Software interoperability
+## Accuracy
+
+# Compliance
+
+# Architectural Constraints
+## Installation
+## Distribution
+
+# Development Constraints
+## Cost
+## Deadline
+## Variability
+## Maintainability
