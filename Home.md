@@ -24,8 +24,8 @@ This wiki is an index of documentations for the Memoriae Project. Which may be c
 
 #### Search & Listing
 7. User shall search & list items on the application.
-    7.1. User shall list items nearby.
-    7.2. User shall search for items by providing the system with keywords.
+   * 7.1. User shall list items nearby.
+   * 7.2. User shall search for items by providing the system with keywords.
 
 ### Nonfunctional Requirements
 
