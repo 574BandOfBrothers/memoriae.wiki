@@ -8,31 +8,31 @@ This wiki is an index of documentations for the Memoriae Project. Which may be c
 ## Requirements
 ### Functional Requirements
 #### Authentication & Authorization
-1. Users shall register to system with their email, phone number and name.[]
+1. Users shall register to system with their email, phone number and name.
 
 #### Entry
-2. Users shall create annotations on existing entries from the system or create new entries or annotations.[]
-2.1. User shall take or upload photos as entries.[]  
-2.2. User shall describe the entry and record information related to it.[]
-2.3. User shall type or select a category for the item he wants to describe.[]
-3. Users shall see list of newest items according to time of entry in descending order.[]
+2. Users shall create annotations on existing entries from the system or create new entries or annotations.
+    2.1. User shall take or upload photos as entries. 
+    2.2. User shall describe the entry and record information related to it.
+    2.3. User shall type or select a category for the item he wants to describe.
+3. Users shall see list of newest items according to time of entry in descending order.
  
 #### Profile
-4. User shall be able to see profile of other users by clicking the anchors on the entry.[]
-5. User shall see details of profile of other user on profile page.[]
-6. User shall follow other users on the application.[]
+4. User shall be able to see profile of other users by clicking the anchors on the entry.
+5. User shall see details of profile of other user on profile page.
+6. User shall follow other users on the application.
 
 #### Search & Listing
-7. User shall search & list items on the application.[]
-7.1. User shall list items nearby.[]
-7.2. User shall search for items by providing the system with keywords.[]
+7. User shall search & list items on the application.
+    7.1. User shall list items nearby.
+    7.2. User shall search for items by providing the system with keywords.
 
-### Nonfunctional Requirements*
+### Nonfunctional Requirements
 
-1. Back-end and application programming interface of the system shall be implemented using Node.js.[]
-2. Applications of the system shall be implemented using Angular.js.[]
-3. System shall require users to enable the application access rights to camera input.[]
-5. System shall use corresponding native maps API to get list of places and artefacts.[]
+1. Back-end and application programming interface of the system shall be implemented using Node.js.
+2. Applications of the system shall be implemented using Angular.js.
+3. System shall require users to enable the application access rights to camera input.
+4. System shall use corresponding native maps API to get list of places and artefacts.
 
 
 
