@@ -30,7 +30,7 @@ This wiki is an index of documentations for the Memoriae Project. Which may be c
 ### Nonfunctional Requirements
 
 1. Back-end and application programming interface of the system shall be implemented using Node.js.
-2. Applications of the system shall be implemented using Angular.js.
+2. Applications of the system shall be implemented using React.
 3. System shall require users to enable the application access rights to camera input.
 4. System shall use corresponding native maps API to get list of places and artefacts.
 
