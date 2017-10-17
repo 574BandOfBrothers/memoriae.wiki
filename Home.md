@@ -52,19 +52,19 @@ The following definitions extends the definitions defined by the web annotation 
 
 ### 3.5 Sort & Filter
 1. The users shall sort and filter the stories they can access according to:
-  * The creator
-  * The story creation and modification time
-  * The annotation types
-  * The annotation count
+    * The creator
+    * The story creation and modification time
+    * The annotation types
+    * The annotation count
 2. The sorting shall be ascending or descending
 
 ### 3.6 Default Sort & Filter
 1. Default sort and filtering services shall be accessible for users via homepage. The services are:
-	* Latest
-	* Top
-	* Today
-	* Map
-	* Time
+    * Latest
+    * Top
+    * Today
+    * Map
+    * Time
 2. Latest stories shall be shown at homepage.
 
 ### 3.7 Search
