@@ -80,11 +80,6 @@ The following definitions extends the definitions defined by the web annotation 
 4. MongoDB shall be used as database management system.
 
 
-TBD | Possible additions:
-~~User shall rate items on the application.~~
-~~Users shall see list of top rated items according to time of entry in descending order.~~
-~~User shall create annotations not just on artefacts but also on items. (No tourist focus?!)~~
-
 ## Mock-ups
 
 We have used Marvelapp for our mock-ups. All future development should be made according to created mock-ups. And new features should be visualised in Marvelapp
