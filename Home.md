@@ -49,10 +49,8 @@ This wiki is an index of documentations for the Memoriae Project.
 * Users shall view annotations related to stories.
 
 ### 3.5 Search & Listing
-* Users shall List and sort stories according to the creator, The story creation time, The annotation types, The annotation count.
-* Default sort and filtering shall be made by based on Latest, Top, Today, Time.
-* Users shall search story titles with text.
-* Users shall search story context with text.
+* Users shall list and sort stories according to the creator, the story creation time, the annotation type, the annotation count.
+* Users shall search stories by titles and context with keywords.
 
 ## 4. Non-functional Requirements
 
