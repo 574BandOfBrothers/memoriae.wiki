@@ -36,7 +36,7 @@ This wiki is an index of documentations for the Memoriae Project.
 
 ### 3.3 Story
 
-* Users shall create stories from scratch. If Users sign in to the app they shall see "New Story" Button on the website.
+* Users shall create stories from scratch. If Users sign in to the app they shall see "Create Story" Button.
 * Users shall set titles to their stories.
 * Users shall take images and videos in the app.
 * Users shall upload media to embed in their stories.
