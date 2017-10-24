@@ -24,56 +24,42 @@ This wiki is an index of documentations for the Memoriae Project.
 
 ### 3.1 Registration
 
-1. Users shall register to system with their email, username and a password.
-2. Users shall request for their usernames with their e-mails when they cannot remember their usernames. The system shall send e-mail regarding forgotten usernames.
-3. Users shall be able to reset their passwords.
+A. Users shall register to system with their email, username and a password.
+B. Users shall request for their usernames with their e-mails when they cannot remember their usernames. The system shall send e-mail regarding forgotten usernames.
+C. Users shall be able to reset their passwords.
 
 ### 3.2 Profile
 
-1. Users shall change their profile password.
-2. Users shall change e-mail information attached to their profile.
-3. Users shall edit and save their personal information.
+A. Users shall change their profile password.
+B. Users shall change e-mail information attached to their profile.
+C. Users shall edit and save their personal information.
 
 ### 3.3 Story
 
-1. Users shall create stories from scratch. If Users sign in to the app they shall see "New Story" Button on the website.
-2. Users shall set titles to their stories.
-3. User shall take images and videos in the app.
-4. User shall upload media to embed in their stories.
+A. Users shall create stories from scratch. If Users sign in to the app they shall see "New Story" Button on the website.
+B. Users shall set titles to their stories.
+C. Users shall take images and videos in the app.
+D. Users shall upload media to embed in their stories.
 
 ### 3.4 Annotations
-1. Users shall select text from the stories and create annotations. 
-2. Users shall add story for an annotation. 
-3. Users shall list annotations for the related 
+A. Users shall select text from the stories and create annotations. 
+B. Users shall add story for an annotation. 
+C. Users shall edit annotations if they are the owner.
+D. Users shall view annotations related to stories.
 
-### 3.5 Sort & Filter
-1. The users shall sort and filter the stories they can access according to:
-    * The creator
-    * The story creation and modification time
-    * The annotation types
-    * The annotation count
-2. The sorting shall be ascending or descending
-
-### 3.6 Default Sort & Filter
-1. Default sort and filtering services shall be accessible for users via homepage. The services are:
-    * Latest
-    * Top
-    * Today
-    * Map
-    * Time
-2. Latest stories shall be shown at homepage.
-
-### 3.7 Search
-
-1. Users shall search story titles with text.
-2. Users shall search story context with text.
+### 3.5 Search & Listing
+A. The users shall sort and filter the stories they can access according to the creator, The story creation and modification time, The annotation types, The annotation count.
+B. The sorting shall be ascending or descending
+C. Default sort and filtering shall be made by based on Latest, Top, Today, Time.
+D. Users shall search story titles with text.
+E.  Users shall search story context with text.
 
 ## 4. Non-functional Requirements
 
-1. Back-end and application programming interface of the system shall be implemented using Node.js.
-2. Applications of the system shall be implemented using React Native.
-3. Javascript shall be programming language.
-4. MongoDB shall be used as database management system.
+A. Back-end and application programming interface of the system shall be implemented using Node.js.
+B. Applications of the system shall be implemented using React Native.
+C. Javascript shall be programming language.
+D. MongoDB shall be used as database management system.
 
 
 ## Mock-ups
