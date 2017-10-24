@@ -10,7 +10,7 @@ This wiki is an index of documentations for the Memoriae Project.
 
 * Story: The living memory items created by the users.
 
-* Story Title: The stories in the system should be targeted by at least one **annotation**. The creators of the stories should assign titles as targets to their stories if they do not target their stories, that will be the target of the story. Story title is the **default annotation** for stories.
+* Annotation: An Annotation is relationship between resources. 
 
 ## 2. References
 
