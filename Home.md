@@ -40,15 +40,16 @@ This wiki is an index of documentations for the Memoriae Project.
 * Users shall set titles to their stories.
 * Users shall take images and videos in the app for stories.
 * Users shall upload images and videos from gallery for their stories.
-* Users shall edit stories if there is no annotation in it and they are the owner.
+* Users shall edit or delete stories if there is no annotation in it and they are the owner.
 * Users shall list their stories in profile page.
 
 ### 3.4 Annotations
 * Users shall select text from the stories and create annotations. 
 * Users shall add story for an annotation. 
-* Users shall edit annotations if they are the owner.
+* Users shall edit or delete annotations if they are the owner.
 * Users shall view annotations related to stories.
 * Users shall list their annotations in profile page.
+
 
 ### 3.5 Search & Listing
 * Users shall list and sort stories according to the creator, the story creation time, the annotation type, the annotation count.
