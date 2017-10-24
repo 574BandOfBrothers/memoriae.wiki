@@ -6,7 +6,7 @@ This repo is created for the Boğaziçi University, Software Engineering - 574 (
 This wiki is an index of documentations for the Memoriae Project. 
 
 ## 1. Terminology
-* User: Anyone who accesses and uses the application.
+* User: Registered people who accesses and uses the application.
 
 * Story: The living memory items created by the users.
 
@@ -36,10 +36,11 @@ This wiki is an index of documentations for the Memoriae Project.
 
 ### 3.3 Story
 
-* Users shall create stories from scratch. If Users sign in to the app they shall see "Create Story" Button.
+* Users shall create stories from scratch. 
 * Users shall set titles to their stories.
-* Users shall take images and videos in the app.
-* Users shall upload media to embed in their stories.
+* Users shall take images and videos in the app for stories.
+* Users shall upload images and videos from gallery for their stories.
+* Users shall edit stories if there is no annotation in it and they are the owner.
 
 ### 3.4 Annotations
 * Users shall select text from the stories and create annotations. 
@@ -48,7 +49,7 @@ This wiki is an index of documentations for the Memoriae Project.
 * Users shall view annotations related to stories.
 
 ### 3.5 Search & Listing
-* The users shall sort and filter the stories they can access according to the creator, The story creation and modification time, The annotation types, The annotation count.
+* Users shall List and sort stories according to the creator, The story creation time, The annotation types, The annotation count.
 * Default sort and filtering shall be made by based on Latest, Top, Today, Time.
 * Users shall search story titles with text.
 * Users shall search story context with text.
