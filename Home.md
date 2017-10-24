@@ -3,14 +3,11 @@
 This repo is created for the Boğaziçi University, Software Engineering - 574 (Software Development As a Team) class. The app will be published at [Landing - Temporary](https://swe574.godaddysites.com) or [Landing - Final](https://www.memoriae.online).
 
 ## About Memoriae
-This wiki is an index of documentations for the Memoriae Project. Which may be considered as an annotation tool for living memories. 
-
+This wiki is an index of documentations for the Memoriae Project. 
 
 ## 1. Terminology
 
-The following definitions extends the definitions defined by the web annotation vocabulary.
-
-1. Story: The **annotation body** written by the users.
+1. Story: The memories created by the users.
 
 2. Story Title: The stories in the system should be targeted by at least one **annotation**. The creators of the stories should assign titles as targets to their stories if they do not target their stories, that will be the target of the story. Story title is the **default annotation** for stories.
 
@@ -29,7 +26,7 @@ The following definitions extends the definitions defined by the web annotation 
 
 1. Users shall register to system with their email, username and a password.
 2. Users shall request for their usernames with their e-mails when they cannot remember their usernames. The system shall send e-mail regarding forgotten usernames.
-3. Users shall reset their passwords. The system shall send a link via their e-mail.
+3. Users shall be able to reset their passwords.
 
 ### 3.2 Profile
 
@@ -41,13 +38,13 @@ The following definitions extends the definitions defined by the web annotation 
 
 1. Users shall create stories from scratch. If Users sign in to the app they shall see "New Story" Button on the website.
 2. Users shall set titles to their stories.
-3. Stories shall embed external or internal resources.
+3. User shall take images and videos in the app.
 4. User shall upload media to embed in their stories.
 
 ### 3.4 Annotations
 1. Users shall select text from the stories and create annotations. 
-2. Users shall add story for their annotations. 
-3. The requirements under **Story** section is also valid for creating annotation body for the annotation created with selecting text from stories.
+2. Users shall add story for an annotation. 
+3. Users shall list annotations for the related 
 
 ### 3.5 Sort & Filter
 1. The users shall sort and filter the stories they can access according to:
