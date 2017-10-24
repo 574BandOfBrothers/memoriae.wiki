@@ -6,10 +6,11 @@ This repo is created for the Boğaziçi University, Software Engineering - 574 (
 This wiki is an index of documentations for the Memoriae Project. 
 
 ## 1. Terminology
+* User: Anyone who accesses and uses the application.
 
-1. Story: The memories created by the users.
+* Story: The living memory items created by the users.
 
-2. Story Title: The stories in the system should be targeted by at least one **annotation**. The creators of the stories should assign titles as targets to their stories if they do not target their stories, that will be the target of the story. Story title is the **default annotation** for stories.
+* Story Title: The stories in the system should be targeted by at least one **annotation**. The creators of the stories should assign titles as targets to their stories if they do not target their stories, that will be the target of the story. Story title is the **default annotation** for stories.
 
 ## 2. References
 
@@ -48,10 +49,9 @@ This wiki is an index of documentations for the Memoriae Project.
 
 ### 3.5 Search & Listing
 * The users shall sort and filter the stories they can access according to the creator, The story creation and modification time, The annotation types, The annotation count.
-* The sorting shall be ascending or descending
 * Default sort and filtering shall be made by based on Latest, Top, Today, Time.
 * Users shall search story titles with text.
-*  Users shall search story context with text.
+* Users shall search story context with text.
 
 ## 4. Non-functional Requirements
 
