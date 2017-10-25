@@ -7,5 +7,4 @@ This wiki is an index of documentations for the Memoriae Project.
 
 # [Project Requirements](https://github.com/574BandOfBrothers/memoriae/wiki/Project-Requirements)
 
-## [Mock-ups] (https://github.com/574BandOfBrothers/memoriae/wiki/Mockups)
-
+# [Mock-ups] (https://github.com/574BandOfBrothers/memoriae/wiki/Mockups
