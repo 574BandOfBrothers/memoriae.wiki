@@ -1316,4 +1316,12 @@ sudo apt-get install -y nodejs
 
 
 
+cd /home/bob/Desktop/MEMORIAE/memoriae-api/src/config/environments
+p src/config/environments/environments.json.example development.json
+cp src/config/environments/environments.json.example test.json
+cp src/config/environments/environments.json.example production.json
+
+
+
+
 
