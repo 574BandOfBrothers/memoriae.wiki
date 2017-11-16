@@ -14,26 +14,49 @@ defines the used packages
 ### development.json
 
   "dependencies": {
+
     "bcryptjs": "2.4.3",
+
     "body-parser": "1.13.3",
+
     "compression": "1.6.2",
+
     "cors": "2.8.3",
+
     "express": "4.15.2",
+
     "express-boom": "^2.0.0",
+
     "helmet": "3.8.2",
+
     "jsonld": "0.4.9",
+
     "jsonwebtoken": "8.1.0",
+
     "mongoose": "4.12.1"
+
   },
+
   "devDependencies": {
+
     "chai": "3.5.0",
+
     "chai-as-promised": "6.0.0",
+
     "chai-http": "3.0.0",
+
     "eslint": "3.19.0",
+
     "eslint-config-airbnb-base": "11.1.3",
+
     "eslint-plugin-import": "2.2.0",
+
     "mocha": "3.3.0",
+
     "nodemon": "1.11.0",
+
     "nyc": "10.3.2",
+
     "sinon": "2.3.4"
-  }
+  
+}
