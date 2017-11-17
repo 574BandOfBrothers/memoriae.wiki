@@ -11,8 +11,11 @@ When you issue the command npm start from the root directory of your nodejs proj
 defines the used packages
 
 ### server.js
-/home/bob/Desktop/574/memoriae-api/node_modules/mongodb/lib
+/home/bob/Desktop/574/memoriae-api/node_modules/mongodb/lib ; normally we have this in here
 
+
+### index.js
+this
 
 ### development.json
 
