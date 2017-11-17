@@ -10,7 +10,7 @@
 * [Labels](https://github.com/574BandOfBrothers/memoriae/wiki/Labels)
 
 ## Design
-* [Mock-Up](https://github.com/574BandOfBrothers/memoriae/wiki/Mockups)
+* [Mock-Up](https://github.com/574BandOfBrothers/memoriae/wiki/Mockup)
 
 ## Development
 * [Branches](https://github.com/574BandOfBrothers/memoriae/wiki/Branches)
