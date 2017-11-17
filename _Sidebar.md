@@ -22,5 +22,5 @@
 * [AWS](https://github.com/574BandOfBrothers/memoriae/wiki/AWS)
 
 ## Notes
-* [Notes](https://github.com/574BandOfBrothers/memoriae/wiki/Notes)
+* [Tool Notes](https://github.com/574BandOfBrothers/memoriae/wiki/Tool-Notes)
 * [TODO](https://github.com/574BandOfBrothers/memoriae/wiki/TODO)
