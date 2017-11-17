@@ -17,10 +17,8 @@
 ## Testing
 
 ## Environment
-* [Docker Hub](https://github.com/574BandOfBrothers/memoriae/wiki/Docker-Hub)
+* [Docker Hub](https://github.com/574BandOfBrothers/memoriae/wiki/Docker)
 * [AWS](https://github.com/574BandOfBrothers/memoriae/wiki/AWS)
-* [Travis CI](https://github.com/574BandOfBrothers/memoriae/wiki/Travis-CI)
-* [Heroku](https://github.com/574BandOfBrothers/memoriae/wiki/Heroku)
 
 ## Notes
 * [Notes](https://github.com/574BandOfBrothers/memoriae/wiki/Notes)
