@@ -18,7 +18,7 @@
 ## Testing
 
 ## Environment
-* [Docker Hub](https://github.com/574BandOfBrothers/memoriae/wiki/Docker)
+* [Docker](https://github.com/574BandOfBrothers/memoriae/wiki/Docker)
 * [AWS](https://github.com/574BandOfBrothers/memoriae/wiki/AWS)
 
 ## Notes
