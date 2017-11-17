@@ -4,6 +4,7 @@
 
 ## Planning
 * [Requirements](https://github.com/574BandOfBrothers/memoriae/wiki/Requirements)
+* [Requirements Elicitation Questions](https://github.com/574BandOfBrothers/memoriae/wiki/Requirements-Elicitation--Questions)
 * [Requirements Elicitation](https://github.com/574BandOfBrothers/memoriae/wiki/Requirements-Elicitation)
 * [Project Planning](https://github.com/574BandOfBrothers/memoriae/wiki/Project-Planning)
 * [Labels](https://github.com/574BandOfBrothers/memoriae/wiki/Labels)
