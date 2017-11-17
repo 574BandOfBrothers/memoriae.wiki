@@ -19,6 +19,7 @@
 
 ## Environment
 * [Docker](https://github.com/574BandOfBrothers/memoriae/wiki/Docker)
+* [Jenkins](https://github.com/574BandOfBrothers/memoriae/wiki/Jenkins)
 * [AWS](https://github.com/574BandOfBrothers/memoriae/wiki/AWS)
 
 ## Notes
