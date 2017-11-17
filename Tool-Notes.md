@@ -15,7 +15,7 @@ defines the used packages
 
 
 ### index.js
-this
+normally node.js runs automatically index.js if no other file is presented. So we prefer to use index.js
 
 ### development.json
 
