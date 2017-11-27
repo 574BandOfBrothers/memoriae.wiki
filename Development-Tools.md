@@ -1,13 +1,20 @@
-## BACKEND - MEMORIAE APP
-
-* bcryptjs
-Optimized bcrypt in JavaScript with zero dependencies. Compatible to the C++ bcrypt binding on node.js and also working in the browser.
-
-* body-parser
-Node.js body parsing middleware. Parse incoming request bodies in a middleware before your handlers, available under the req.body property.
-
-* compression
-Node.js compression middleware.
-The following compression codings are supported:
-deflate
-gzip
+| Package       | Link                    | Explanation                           | 
+| ------------- |:------------------------------:|:------------------------------:|
+| bcryptjs      | https://www.npmjs.com/package/bcryptjs | Optimized bcrypt in JavaScript with zero dependencies.  |
+| body-parser   | https://www.npmjs.com/package/body-parser |Node.js body parsing middleware. |
+| compression   | https://www.npmjs.com/package/compression | Node.js compression middleware. |
+| cors          | https://www.npmjs.com/package/cors | CORS is a node.js package for providing a Connect/Express middleware that can be used to enable CORS with various options.|
+| express       | https://www.npmjs.com/package/express| Fast, unopinionated, minimalist web framework for node. |
+| express-boom  | https://www.npmjs.com/package/express-boom| Boom response objects in Express. |
+| helmet        | https://www.npmjs.com/package/helmet | Helmet helps you secure your Express apps by setting various HTTP headers. | 
+| jsonld        | https://www.npmjs.com/package/jsonld | This library is an implementation of the JSON-LD specification in JavaScript. | 
+| jsonwebtoken  | https://www.npmjs.com/package/jsonwebtoken|An implementation of JSON Web Tokens.| 
+| mongoose      | http://mongoosejs.com/| elegant mongodb object modeling for node.js|| 
+| chai          | http://chaijs.com/|Chai is a BDD / TDD assertion library for node and the browser that can be delightfully paired with any javascript testing framework.| 
+| chai-as-promised |https://github.com/domenic/chai-as-promised|Chai as Promised extends Chai with a fluent language for asserting facts about promises.| 
+| chai-HTTP     |https://github.com/chaijs/chai-http|HTTP integration testing with Chai assertions.| 
+| eslint |https://eslint.org/|The pluggable linting utility for JavaScript and JSX| 
+| mocha |https://mochajs.org/|Mocha is a feature-rich JavaScript test framework| 
+| nodemon | https://nodemon.io/ |Nodemon is a utility that will monitor for any changes in your source and automatically restart your server| 
+| nyc |https://www.npmjs.com/package/nyc|Istanbul's state of the art command line interface, with support for: applications that spawn subprocesses| 
+| sinon |http://sinonjs.org/|Standalone test spies, stubs and mocks for JavaScript. | 
