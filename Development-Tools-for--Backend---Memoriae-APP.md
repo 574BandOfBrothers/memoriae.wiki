@@ -1,4 +1,4 @@
-| **Package       **| **Link                    **| **Explanation                           **| 
+|Package|Link|Explanation| 
 | ------------- |:------------------------------:|:------------------------------:|
 | bcryptjs      | https://www.npmjs.com/package/bcryptjs | Optimized bcrypt in JavaScript with zero dependencies.  |
 | body-parser   | https://www.npmjs.com/package/body-parser |Node.js body parsing middleware. |
