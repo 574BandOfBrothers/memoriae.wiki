@@ -1,4 +1,4 @@
-# BACKEND - MEMORIAE APP
+## BACKEND - MEMORIAE APP
 
 * bcryptjs
 Optimized bcrypt in JavaScript with zero dependencies. Compatible to the C++ bcrypt binding on node.js and also working in the browser.
