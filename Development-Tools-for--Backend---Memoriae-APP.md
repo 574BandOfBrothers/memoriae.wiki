@@ -1,3 +1,12 @@
+Our backend will be running on NodeJS
+
+https://nodejs.org/en/
+
+Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient. Node.js' package ecosystem, npm, is the largest ecosystem of open source libraries in the world.
+
+
+Following Node.JS libraries will be used:
+
 |Package|Link|Explanation| 
 | ------------- |:------------------------------:|:------------------------------:|
 | bcryptjs      | https://www.npmjs.com/package/bcryptjs | Optimized bcrypt in JavaScript with zero dependencies.  |
