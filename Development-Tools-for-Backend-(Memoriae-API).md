@@ -7,6 +7,8 @@ Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.j
 
 Following Node.JS libraries will be used:
 
+#BACKEND TOOLS
+
 |Package|Link|Explanation| 
 | ------------- |:------------------------------:|:------------------------------:|
 | bcryptjs      | https://www.npmjs.com/package/bcryptjs | Optimized bcrypt in JavaScript with zero dependencies.  |
@@ -24,7 +26,7 @@ Following Node.JS libraries will be used:
 | nodemon | https://nodemon.io/ |Nodemon is a utility that will monitor for any changes in your source and automatically restart your server| 
 | nyc |https://www.npmjs.com/package/nyc|Istanbul's state of the art command line interface, with support for: applications that spawn subprocesses| 
 
-
+#TEST TOOLS
 |Package|Link|Explanation| 
 | ------------- |:------------------------------:|:------------------------------:|
 | chai          | http://chaijs.com/|Chai is a BDD / TDD assertion library for node and the browser that can be delightfully paired with any javascript testing framework.|
