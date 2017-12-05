@@ -7,7 +7,7 @@ Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.j
 
 Following Node.JS libraries will be used:
 
-#BACKEND TOOLS
+# BACKEND TOOLS
 
 |Package|Link|Explanation| 
 | ------------- |:------------------------------:|:------------------------------:|
@@ -26,7 +26,7 @@ Following Node.JS libraries will be used:
 | nodemon | https://nodemon.io/ |Nodemon is a utility that will monitor for any changes in your source and automatically restart your server| 
 | nyc |https://www.npmjs.com/package/nyc|Istanbul's state of the art command line interface, with support for: applications that spawn subprocesses| 
 
-#TEST TOOLS
+# BACKEND TEST TOOLS
 
 |Package|Link|Explanation| 
 | ------------- |:------------------------------:|:------------------------------:|
