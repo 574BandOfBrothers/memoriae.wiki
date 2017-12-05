@@ -19,11 +19,15 @@ Following Node.JS libraries will be used:
 | jsonld        | https://www.npmjs.com/package/jsonld | This library is an implementation of the JSON-LD specification in JavaScript. | 
 | jsonwebtoken  | https://www.npmjs.com/package/jsonwebtoken|An implementation of JSON Web Tokens.| 
 | mongoose      | http://mongoosejs.com/| elegant mongodb object modeling for node.js|| 
-| chai          | http://chaijs.com/|Chai is a BDD / TDD assertion library for node and the browser that can be delightfully paired with any javascript testing framework.| 
 | chai-as-promised |https://github.com/domenic/chai-as-promised|Chai as Promised extends Chai with a fluent language for asserting facts about promises.| 
-| chai-HTTP     |https://github.com/chaijs/chai-http|HTTP integration testing with Chai assertions.| 
 | eslint |https://eslint.org/|The pluggable linting utility for JavaScript and JSX| 
-| mocha |https://mochajs.org/|Mocha is a feature-rich JavaScript test framework| 
 | nodemon | https://nodemon.io/ |Nodemon is a utility that will monitor for any changes in your source and automatically restart your server| 
 | nyc |https://www.npmjs.com/package/nyc|Istanbul's state of the art command line interface, with support for: applications that spawn subprocesses| 
-| sinon |http://sinonjs.org/|Standalone test spies, stubs and mocks for JavaScript. | 
+
+
+
+| chai          | http://chaijs.com/|Chai is a BDD / TDD assertion library for node and the browser that can be delightfully paired with any javascript testing framework.|
+| sinon |http://sinonjs.org/|Standalone test spies, stubs and mocks for JavaScript. |
+| mocha |https://mochajs.org/|Mocha is a feature-rich JavaScript test framework|
+| chai-HTTP     |https://github.com/chaijs/chai-http|HTTP integration testing with Chai assertions.| 
+
