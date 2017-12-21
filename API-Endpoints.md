@@ -112,8 +112,9 @@ Endpoint consumes User Schema
 
 **GET /me**
 - Lists the authenticated user info
+- Passwords should be excluded
 
-** GET /me/stories**
+**GET /me/stories**
 - Lists the stories added by the authenticated user
 
 # Uploads Endpoint
