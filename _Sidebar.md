@@ -16,7 +16,7 @@
 ## Development
 * [Branches](https://github.com/574BandOfBrothers/memoriae/wiki/Branches)
 * [Tools for Backend](https://github.com/574BandOfBrothers/memoriae/wiki/Development-Tools-for-Backend-(Memoriae-API))
-* [Tools for frontend](https://github.com/574BandOfBrothers/memoriae/wiki/Development-Tools-for-Frontend-(Memoriae-APP))
+* [Tools for Frontend](https://github.com/574BandOfBrothers/memoriae/wiki/Development-Tools-for-Frontend-(Memoriae-APP))
 
 ## Testing
 
