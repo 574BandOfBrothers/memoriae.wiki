@@ -37,13 +37,10 @@ Endpoint consumes User Schema
 
 **GET /users/:id**
 - Gets user with given id
-- It fails with 404-Error message if id given is not valid or not exists
 
 **POST /users**
 - Creates a user record
 - Upon creation user slug will be created automatically from user’s name (first name, last name) if same slug exists it will be created with increment like john-doe-2
-- It fails with 400 error message if email is already taken
-- It fails with 400 error message if required fields are not provided
 
 **PUT /users/:id**
 - Updates user with given id with given data
