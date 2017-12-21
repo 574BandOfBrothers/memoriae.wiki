@@ -46,6 +46,9 @@
 **DELETE /annotations/:annotationId**
 - https://www.w3.org/TR/annotation-protocol/#annotation-pages
 
+# Authenticate Endpoint
+
+**POST /authenticate**
 
 # Users Endpoint
 
