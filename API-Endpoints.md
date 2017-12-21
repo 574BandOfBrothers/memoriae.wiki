@@ -1,6 +1,6 @@
 # Memoriae API Endpoints
 
-| Endpoint      |Link           | Methods        | 
+| Endpoint      |Link           | Method        | 
 | ------------- | ------------- |:-------------:|
 | Login a User | http://api.memoriae.online/authenticate  |  POST |
 | Register a User | http://api.memoriae.online/users  |  POST |
@@ -13,4 +13,5 @@
 | Search Stories | http://api.memoriae.online/search?query=${query}| GET |
 
 # Annotations API Endpoints
+| Endpoint      |Link           | Methods        | 
 | Get Annotations | http://api.memoriae.online/annotations| GET |
