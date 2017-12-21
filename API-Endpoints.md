@@ -54,10 +54,10 @@ Endpoint consumes User Schema
 
 # Stories Endpoint
 
-**GET /stories **
+**GET /stories**
 - List all stories recorded to the system
 
-**get /stories/:storyId**
+**GET /stories/:storyId**
 - Gets story with given id
 
 **POST /stories**
