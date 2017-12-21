@@ -49,6 +49,11 @@
 # Authenticate Endpoint
 
 **POST /authenticate**
+- Gets e-mail and password from user
+- Sends access token on success
+- _Authentication failed. Database Error!_ message is sent on database error
+- _Authentication failed. User not found._ message is sent if the user is not found
+- _Authentication failed. Wrong password._ message is sent if the password does not match
 
 # Users Endpoint
 
@@ -73,6 +78,8 @@ Endpoint consumes User Schema
 - Deletes user with given id
 - User record will be softly deleted by setting the deletion time.
 
+# Search Endpoint
+
 # Stories Endpoint
 
 **GET /stories**
@@ -90,6 +97,10 @@ Endpoint consumes User Schema
 **DELETE /stories/:storyId**
 - Deletes the story with given id
 - The story record will be softly deleted by setting the deletion time.
+
+# Me Endpoint
+
+# Uploads Endpoint
 
 
 
