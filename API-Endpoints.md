@@ -14,4 +14,5 @@
 
 # Annotations API Endpoints
 | Endpoint      |Link           | Methods        | 
+| ------------- | ------------- |:-------------:|
 | Get Annotations | http://api.memoriae.online/annotations| GET |
