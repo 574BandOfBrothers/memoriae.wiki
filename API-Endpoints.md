@@ -19,7 +19,6 @@
 
 
 # General Properties for Endpoints
-- API uses semantic versioning v1/, v2/
 - API output as JSON and able to get requests with JSON objects.
 - API responses follow HTTP Response Code standards.
 - Routes configured by RESTFUL approach.
