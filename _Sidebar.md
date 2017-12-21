@@ -11,6 +11,7 @@
 
 ## Design
 * [Mock-Up](https://github.com/574BandOfBrothers/memoriae/wiki/Mockup)
+* [API Endpoints](https://github.com/574BandOfBrothers/memoriae/wiki/API-Endpoints)
 
 ## Development
 * [Branches](https://github.com/574BandOfBrothers/memoriae/wiki/Branches)
