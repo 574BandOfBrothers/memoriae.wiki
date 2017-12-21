@@ -17,6 +17,7 @@
 | -| ------------- | ------------- |:-------------:|
 | 1| Get Annotations | http://api.memoriae.online/annotations| GET |
 
+---
 
 # General Properties for Endpoints
 - API output as JSON and able to get requests with JSON objects.
@@ -29,6 +30,7 @@
   - DELETE resource/:id -> Delete specific resource
 
 # Users Endpoint
+
 Endpoint consumes User Schema
 
 **GET /users**
@@ -49,4 +51,24 @@ Endpoint consumes User Schema
 **DELETE /users/:id**
 - Deletes user with given id
 - User record will be softly deleted by setting the deletion time.
+
+# Stories Endpoint
+
+**GET /stories **
+- List all stories recorded to the system
+
+**get /stories/:storyId**
+- Gets story with given id
+
+**POST /stories**
+- Creates a story
+
+**PUT /stories/:storyId**
+- Updates the story with given id with given data
+
+**DELETE /stories/:storyId**
+- Deletes the story with given id
+- The story record will be softly deleted by setting the deletion time.
+
+
 
