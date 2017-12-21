@@ -80,6 +80,16 @@ Endpoint consumes User Schema
 
 # Search Endpoint
 
+**GET /search?query**
+- Searches the stories according the fields below:
+  - title
+  - time
+  - tags
+  - body
+  - location
+- Fields are _or_red
+
+
 # Stories Endpoint
 
 **GET /stories**
