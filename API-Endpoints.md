@@ -110,7 +110,14 @@ Endpoint consumes User Schema
 
 # Me Endpoint
 
+**GET /me**
+- Lists the authenticated user info
+
+** GET /me/stories**
+- Lists the stories added by the authenticated user
+
 # Uploads Endpoint
+
 
 
 
