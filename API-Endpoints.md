@@ -29,6 +29,24 @@
   - PUT resource/:id -> Update specific resource
   - DELETE resource/:id -> Delete specific resource
 
+# Annotations Endpoint
+
+**GET /annotations**
+- https://www.w3.org/TR/annotation-protocol/#annotation-containers
+
+**GET /annotations/page/:id?iris=type**
+- https://www.w3.org/TR/annotation-protocol/#annotation-retrieval
+
+**GET /annotations/:annotationId**
+- https://www.w3.org/TR/annotation-protocol/#annotation-pages
+
+**POST /annotations**
+- https://www.w3.org/TR/annotation-protocol/#create-a-new-annotation
+
+**DELETE /annotations/:annotationId**
+- https://www.w3.org/TR/annotation-protocol/#annotation-pages
+
+
 # Users Endpoint
 
 Endpoint consumes User Schema
