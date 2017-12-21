@@ -27,4 +27,5 @@
 
 ## Notes
 * [Tool Notes](https://github.com/574BandOfBrothers/memoriae/wiki/Tool-Notes)
+* [APP Notes](https://github.com/574BandOfBrothers/memoriae/wiki/APP-Notes)
 * [TODO](https://github.com/574BandOfBrothers/memoriae/wiki/TODO)
