@@ -1,6 +1,6 @@
 # Memoriae API Endpoints
 
-| Number| Endpoint      |Link           | Method        | 
+| No| Endpoint      |Link           | Method        | 
 | -| ------------- | ------------- |:-------------:|
 | 1| Login a User | http://api.memoriae.online/authenticate  |  POST |
 | 2| Register a User | http://api.memoriae.online/users  |  POST |
