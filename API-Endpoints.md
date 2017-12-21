@@ -118,6 +118,7 @@ Endpoint consumes User Schema
 
 # Uploads Endpoint
 
-
+**GET /uploads/request**
+- Get a signed Url for S3 file upload
 
 
