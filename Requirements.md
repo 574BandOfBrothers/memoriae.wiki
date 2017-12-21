@@ -33,7 +33,7 @@ The following definitions extends the defitions defined by the web annotation vo
 ### 3.3 Story
 
 1. Users shall create annotation bodies as stories from scratch. If Users sign the website in, they shall see "New Story" Button on the website.
-2. Users shall set titles to their stories. By default, every story (annotation body) is annotated by thier titles. The annotation is textual.
+2. Users shall set titles to their stories. By default, every story (annotation body) is annotated by their titles. The annotation is textual.
 3. Users shall create other annotations besides their titles. (default annotation)
 4. Stories shall embed external or internal resources.
 5. User shall upload media to embed to their stories.
