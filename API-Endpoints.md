@@ -13,6 +13,6 @@
 | 9| Search Stories | http://api.memoriae.online/search?query=${query}| GET |
 
 # Annotations API Endpoints
-| Endpoint      |Link           | Methods        | 
-| ------------- | ------------- |:-------------:|
-| Get Annotations | http://api.memoriae.online/annotations| GET |
+| No| Endpoint      |Link           | Methods        | 
+| -| ------------- | ------------- |:-------------:|
+| 1| Get Annotations | http://api.memoriae.online/annotations| GET |
