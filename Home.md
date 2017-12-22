@@ -5,8 +5,3 @@ This repo is created for the Boğaziçi University, Software Engineering - 574 (
 ## About Memoriae
 This wiki is an index of documentations for the Memoriae Project. 
 
-### [Requirements](https://github.com/574BandOfBrothers/memoriae/wiki/Requirements)
-
-### [Requirements Elicitation](https://github.com/574BandOfBrothers/memoriae/wiki/Requirements-Elicitation)
-
-### [Mock-Up](https://github.com/574BandOfBrothers/memoriae/wiki/Mockups)
