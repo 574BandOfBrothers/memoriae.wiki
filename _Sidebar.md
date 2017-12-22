@@ -19,6 +19,7 @@
 * [Tools for Frontend](https://github.com/574BandOfBrothers/memoriae/wiki/Development-Tools-for-Frontend-(Memoriae-APP))
 
 ## Testing
+* [Testing Tools](https://github.com/574BandOfBrothers/memoriae/wiki/Testing)
 
 ## Environment
 * [Auto Deployment](https://github.com/574BandOfBrothers/memoriae/wiki/Auto-Deployment)
