@@ -87,7 +87,7 @@ Endpoint consumes User Schema
   - tags
   - body
   - location
-- Fields are _or_red
+- Fields are _or_ red
 
 
 # Stories Endpoint
