@@ -1,6 +1,6 @@
 
 
-# BACKEND TEST TOOLS
+# TEST TOOLS
 
 |Package|Link|Explanation| 
 | ------------- |:------------------------------:|:------------------------------:|
@@ -9,3 +9,8 @@
 | mocha |https://mochajs.org/|Mocha is a feature-rich JavaScript test framework|
 | chai-HTTP     |https://github.com/chaijs/chai-http|HTTP integration testing with Chai assertions.| 
 
+To run tests, jest is used for tests;
+`$ npm run test`
+
+To create optimized production build; 
+`$ npm run build`
