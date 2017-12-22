@@ -21,9 +21,14 @@
 ## Testing
 
 ## Environment
+* [Auto Deployment](https://github.com/574BandOfBrothers/memoriae/wiki/Auto-Deployment)
 * [Docker](https://github.com/574BandOfBrothers/memoriae/wiki/Docker)
 * [Jenkins](https://github.com/574BandOfBrothers/memoriae/wiki/Jenkins)
 * [AWS](https://github.com/574BandOfBrothers/memoriae/wiki/AWS)
+
+## API
+* [API Endpoints](https://github.com/574BandOfBrothers/memoriae/wiki/API-Endpoints)
+
 
 ## Notes
 * [Tool Notes](https://github.com/574BandOfBrothers/memoriae/wiki/Tool-Notes)
