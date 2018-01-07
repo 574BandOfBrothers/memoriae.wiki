@@ -1,3 +1,34 @@
+# Postman Export
+Instead of typing you can just download our POSTMAN Collection JSON here:
+[Postman Export:  Collection JSON ](https://github.com/574BandOfBrothers/memoriae-utils/blob/master/Memoriae.postman_collection.json)
+
+
+
+# Sample Requests
+
+## 2 Register A User
+![Register User](https://github.com/574BandOfBrothers/memoriae-utils/blob/master/1%20Login%20a%20User.png?raw=true)
+
+## 1 Login a User
+![Login a User](https://github.com/574BandOfBrothers/memoriae-utils/blob/master/1%20Login%20a%20User.png?raw=true)
+
+## 3 Get User Information
+![Get User Information](https://github.com/574BandOfBrothers/memoriae-utils/blob/master/3%20Get%20User%20Information.png?raw=true)
+
+## 4 Get List of Users
+![Get List of Users](https://github.com/574BandOfBrothers/memoriae-utils/blob/master/4%20Get%20List%20of%20Users.png?raw=true)
+
+## 5 Get User Stories
+![Get User Stories](https://github.com/574BandOfBrothers/memoriae-utils/blob/master/5%20Get%20User%20Stories.png?raw=true)
+
+## 6 Get Pictures of a Story
+![Get Pictures of a Story](https://github.com/574BandOfBrothers/memoriae-utils/blob/master/6%20Get%20Pictures.png)
+
+## 7 Search Stories
+![Search Stories](https://github.com/574BandOfBrothers/memoriae-utils/blob/master/7%20Search%20Stories.png)
+
+
+
 # Memoriae API Endpoints
 
 | No| Endpoint      |Link           | Method        | 
