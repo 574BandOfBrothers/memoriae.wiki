@@ -32,7 +32,7 @@ Instead of typing you can just download our POSTMAN Collection JSON and import t
 
 
 
-# Memoriae API Endpoints
+# ALL API Endpoints
 
 | No| Endpoint      |Link           | Method        | 
 | -| ------------- | ------------- |:-------------:|
