@@ -1,5 +1,5 @@
 # Postman Export
-Instead of typing you can just download our POSTMAN Collection JSON here:
+Instead of typing you can just download our POSTMAN Collection JSON and import to your own POSTMAN easily:
 
 [Postman Export:  Collection JSON ](https://github.com/574BandOfBrothers/memoriae-utils/blob/master/Memoriae.postman_collection.json)
 
